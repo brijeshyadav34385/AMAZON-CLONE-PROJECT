@@ -18,12 +18,12 @@
 .logo{
     background-image: url("amazon-logo.png");
     /* background-size: cover; */
-    background-size: contain;   /* cover ki jagah contain better rahega */
+    background-size: contain;   
     background-repeat: no-repeat;
     background-position: center;
     height: 100%;
     width: 100%;
-    border: 2px solid transparent;   /* normal time invisible */
+    border: 2px solid transparent;   
     transition: 0.3s;  
 }
 .border{
